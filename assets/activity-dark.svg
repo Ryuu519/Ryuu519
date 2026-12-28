@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="188" viewBox="0 0 700 188" role="img" aria-label="ryuu519 GitHub activity summary">
+  <defs>
+    <linearGradient id="actGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff7edb" />
+      <stop offset="50%" stop-color="#bd93f9" />
+      <stop offset="100%" stop-color="#56d4dd" />
+    </linearGradient>
+    <style>
+      .header { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'DejaVu Sans Mono', Consolas, monospace; font-size: 11px; fill: #8b949e; }
+      .klabel { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'DejaVu Sans Mono', Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; fill: #8b949e; }
+      .kval { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'DejaVu Sans Mono', Consolas, monospace; font-size: 18px; font-weight: 700; fill: url(#actGrad); }
+      .slabel { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'DejaVu Sans Mono', Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; fill: url(#actGrad); }
+      .rname { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'DejaVu Sans Mono', Consolas, monospace; font-size: 12px; font-weight: 600; fill: #e6edf3; }
+      .muted { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'DejaVu Sans Mono', Consolas, monospace; font-size: 11px; fill: #8b949e; }
+      .note { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'DejaVu Sans Mono', Consolas, monospace; font-size: 10px; fill: #8b949e; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="698" height="186" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <circle cx="22" cy="17" r="5" fill="#ff5f56" />
+  <circle cx="40" cy="17" r="5" fill="#ffbd2e" />
+  <circle cx="58" cy="17" r="5" fill="#27c93f" />
+  <text x="350" y="21" text-anchor="middle" class="header">ryuu519@github — ~/activity</text>
+  <line x1="1" y1="34" x2="699" y2="34" stroke="#21262d" stroke-width="1" />
+  <g>
+    <text x="26" y="60" class="klabel">PUBLIC REPOS</text>
+    <text x="26" y="84" class="kval">—</text>
+    <text x="188" y="60" class="klabel">TOTAL STARS</text>
+    <text x="188" y="84" class="kval">—</text>
+    <text x="350" y="60" class="klabel">FOLLOWERS</text>
+    <text x="350" y="84" class="kval">—</text>
+    <text x="512" y="60" class="klabel">LAST PUSH</text>
+    <text x="512" y="84" class="kval">—</text>
+  </g>
+  <line x1="26" y1="99" x2="674" y2="99" stroke="#21262d" stroke-width="1" />
+  <text x="26" y="116" class="slabel">RECENTLY UPDATED</text>
+  <g>
+    <text x="26" y="136" class="muted">Connect internet or run GitHub Actions to populate live activity.</text>
+  </g>
+  <text x="26" y="168" class="note">Tip: enable the GitHub Actions workflow to render the full 26-week heatmap.</text>
+</svg>

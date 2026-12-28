@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="210" viewBox="0 0 700 210" role="img" aria-label="ryuu519 languages and tech stack">
+  <defs>
+    <clipPath id="stackBarClip">
+      <rect x="26" y="62" width="648" height="14" rx="7" />
+    </clipPath>
+    <linearGradient id="accentTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff7edb" />
+      <stop offset="50%" stop-color="#bd93f9" />
+      <stop offset="100%" stop-color="#56d4dd" />
+    </linearGradient>
+    <style>
+      .header { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'DejaVu Sans Mono', Consolas, monospace; font-size: 11px; fill: #8b949e; }
+      .label { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'DejaVu Sans Mono', Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; fill: url(#accentTop); }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'DejaVu Sans Mono', Consolas, monospace; font-size: 12px; }
+      .val { fill: #e6edf3; font-weight: 600; }
+      .muted { fill: #8b949e; }
+      .pill { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'DejaVu Sans Mono', Consolas, monospace; font-size: 11px; fill: #d8b4fe; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="698" height="208" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <circle cx="22" cy="17" r="5" fill="#ff5f56" />
+  <circle cx="40" cy="17" r="5" fill="#ffbd2e" />
+  <circle cx="58" cy="17" r="5" fill="#27c93f" />
+  <text x="350" y="21" text-anchor="middle" class="header">ryuu519@github — ~/stack</text>
+  <line x1="1" y1="34" x2="699" y2="34" stroke="#21262d" stroke-width="1" />
+  <text x="26" y="52" class="label">LANGUAGES ACROSS PUBLIC REPOS</text>
+  <rect x="26" y="62" width="648" height="14" rx="7" fill="#161b22" />
+  <g clip-path="url(#stackBarClip)">
+    <rect x="26.0" y="62" width="226.8" height="14" fill="#ff7edb" />
+    <rect x="252.8" y="62" width="194.4" height="14" fill="#bd93f9" />
+    <rect x="447.2" y="62" width="142.6" height="14" fill="#818cf8" />
+    <rect x="589.8" y="62" width="51.8" height="14" fill="#60a5fa" />
+    <rect x="641.6" y="62" width="32.4" height="14" fill="#56d4dd" />
+  </g>
+  <g>
+    <circle cx="31" cy="100" r="4.5" fill="#ff7edb" />
+    <text x="42" y="104" class="mono"><tspan class="val">Python</tspan><tspan class="muted">  35.0%</tspan></text>
+    <circle cx="247" cy="100" r="4.5" fill="#bd93f9" />
+    <text x="258" y="104" class="mono"><tspan class="val">C++</tspan><tspan class="muted">  30.0%</tspan></text>
+    <circle cx="463" cy="100" r="4.5" fill="#818cf8" />
+    <text x="474" y="104" class="mono"><tspan class="val">Go</tspan><tspan class="muted">  22.0%</tspan></text>
+    <circle cx="31" cy="124" r="4.5" fill="#60a5fa" />
+    <text x="42" y="128" class="mono"><tspan class="val">Shell</tspan><tspan class="muted">  8.0%</tspan></text>
+    <circle cx="247" cy="124" r="4.5" fill="#56d4dd" />
+    <text x="258" y="128" class="mono"><tspan class="val">SQL</tspan><tspan class="muted">  5.0%</tspan></text>
+  </g>
+  <line x1="26" y1="146" x2="674" y2="146" stroke="#21262d" stroke-width="1" />
+  <g>
+    <rect x="26" y="164" width="124" height="24" rx="12" fill="#1f1a30" stroke="#3e3263" stroke-width="1" />
+    <text x="88.0" y="180" text-anchor="middle" class="pill">Go · Gin · GORM</text>
+    <rect x="160" y="164" width="110" height="24" rx="12" fill="#1f1a30" stroke="#3e3263" stroke-width="1" />
+    <text x="215.0" y="180" text-anchor="middle" class="pill">C++20 · CMake</text>
+    <rect x="280" y="164" width="62" height="24" rx="12" fill="#1f1a30" stroke="#3e3263" stroke-width="1" />
+    <text x="311.0" y="180" text-anchor="middle" class="pill">Python</text>
+    <rect x="352" y="164" width="90" height="24" rx="12" fill="#1f1a30" stroke="#3e3263" stroke-width="1" />
+    <text x="397.0" y="180" text-anchor="middle" class="pill">Oracle SQL</text>
+    <rect x="452" y="164" width="49" height="24" rx="12" fill="#1f1a30" stroke="#3e3263" stroke-width="1" />
+    <text x="476.5" y="180" text-anchor="middle" class="pill">Bash</text>
+    <rect x="511" y="164" width="42" height="24" rx="12" fill="#1f1a30" stroke="#3e3263" stroke-width="1" />
+    <text x="532.0" y="180" text-anchor="middle" class="pill">Git</text>
+  </g>
+</svg>

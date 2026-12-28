@@ -1,28 +1,47 @@
+<!-- Hero card: anime Braille art + neofetch info -->
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=ryuu519&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F203905487%3Fv%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=ryuu519&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F203905487%3Fv%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Adrian Rusu's projects" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-dark.svg" width="100%" alt="ryuu519 — anime Braille art neofetch card" />
+</picture>
+
+<!-- Quick navigation links -->
+<p align="center">
+  <sub>(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧ &nbsp;·&nbsp; <a href="https://github.com/ryuu519">GitHub</a> &nbsp;·&nbsp; <a href="#stack">Stack</a> &nbsp;·&nbsp; <a href="#up-close">Projects</a> &nbsp;·&nbsp; <a href="#activity">Activity</a></sub>
+</p>
+
+<!-- Languages & stack breakdown -->
+### Stack
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img src="./assets/stack-dark.svg" width="100%" alt="Languages and tech stack across public repositories" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=ryuu519&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=ryuu519&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" alt="" />
 </picture>
 
-<a href="https://github.com/ryuu519">GitHub</a>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=ryuu519&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=ryuu519&mode=dark&v=2026-11-11" width="100%" alt="About Adrian Rusu: Open-source maintainer" />
-</picture>
-
+<!-- Featured repositories (clickable 2x2 grid) -->
 ### Up close
 
-<a href="https://github.com/Ryuu519/RPMFanatics-Virtual-Garage"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ryuu519&i=0&r=RPMFanatics-Virtual-Garage&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ryuu519&i=0&r=RPMFanatics-Virtual-Garage&mode=dark&v=2026-11-11" width="49%" alt="RPMFanatics-Virtual-Garage: A Virtual Garage and Car Meet community web application built with Go (Gin &amp; GORM). Allows car enthusiasts to showcase their builds, track modifications, organize local car meets, and manage garage privacy with JWT-based RBAC." /></picture></a> <a href="https://github.com/Ryuu519/MiniRPG"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ryuu519&i=1&r=MiniRPG&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ryuu519&i=1&r=MiniRPG&mode=dark&v=2026-11-11" width="49%" alt="MiniRPG: Small RPG in C++ for learning game development." /></picture></a>
-<a href="https://github.com/Ryuu519/Platformer_DMC_Inspired"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ryuu519&i=2&r=Platformer_DMC_Inspired&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ryuu519&i=2&r=Platformer_DMC_Inspired&mode=dark&v=2026-11-11" width="49%" alt="Platformer_DMC_Inspired: " /></picture></a> <a href="https://github.com/Ryuu519/Data-Structures"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ryuu519&i=3&r=Data-Structures&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ryuu519&i=3&r=Data-Structures&mode=dark&v=2026-11-11" width="49%" alt="Data-Structures: Different data structures implementation in python" /></picture></a>
+<a href="https://github.com/Ryuu519/RPMFanatics-Virtual-Garage"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-rpmfanatics-light.svg" /><img src="./assets/card-rpmfanatics-dark.svg" width="49%" alt="RPMFanatics-Virtual-Garage" /></picture></a> <a href="https://github.com/Ryuu519/MiniRPG"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-minirpg-light.svg" /><img src="./assets/card-minirpg-dark.svg" width="49%" alt="MiniRPG" /></picture></a>
+<a href="https://github.com/Ryuu519/Platformer_DMC_Inspired"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-dmc-light.svg" /><img src="./assets/card-dmc-dark.svg" width="49%" alt="Platformer_DMC_Inspired" /></picture></a> <a href="https://github.com/Ryuu519/Data-Structures"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-dsa-light.svg" /><img src="./assets/card-dsa-dark.svg" width="49%" alt="Data-Structures" /></picture></a>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=ryuu519&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=ryuu519&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" alt="" />
 </picture>
 
-<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+<!-- Contribution activity & streaks -->
+### Activity
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+  <img src="./assets/activity-dark.svg" width="100%" alt="Contribution activity and streaks" />
+</picture>
+
+<!-- Optional: uncomment to add a small anime pixel art GIF at the bottom -->
+<p align="center">
+  <img src="./assets/pixel-girl.gif" width="160" alt="anime pixel art" />
+</p>
