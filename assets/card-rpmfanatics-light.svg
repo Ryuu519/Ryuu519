@@ -21,9 +21,9 @@
   <rect x="0" y="0" width="400" height="4" fill="url(#cardGrad0)" clip-path="url(#cardClip0)" />
   <text x="20" y="38"><tspan class="prompt">&gt; </tspan><tspan class="name">RPMFanatics-Virtual-Garage</tspan></text>
   <line x1="20" y1="49" x2="380" y2="49" stroke="#d0d7de" stroke-width="1" />
-  <text x="20" y="70" class="desc">A Virtual Garage and Car Meet community web</text>
-  <text x="20" y="89" class="desc">application built with Go (Gin &amp; GORM). Allows</text>
-  <text x="20" y="108" class="desc">car enthusiasts to showcase their builds,...</text>
+  <text x="20" y="70" class="desc">Virtual Garage and Car Meet web app in Go (Gin</text>
+  <text x="20" y="89" class="desc">&amp; GORM) with build tracking and JWT-based</text>
+  <text x="20" y="108" class="desc">RBAC.</text>
   <circle cx="25" cy="134" r="4.5" fill="#db2777" />
   <text x="35" y="138" class="lang">Go</text>
 

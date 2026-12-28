@@ -96,7 +96,7 @@ THEMES = {
         "divider": "#30363d",
         "key": "#bd93f9",
         "val": "#e6edf3",
-        "swatches": ["#ff7edb", "#bd93f9", "#56d4dd", "#50fa7b", "#f1fa8c", "#ffb86c", "#ff5555"],
+        "swatches": ["#ff7edb", "#e985e5", "#d38cef", "#bd93f9", "#9ba9f0", "#78bee6", "#56d4dd"],
         "lang_colors": ["#ff7edb", "#bd93f9", "#818cf8", "#60a5fa", "#56d4dd", "#a78bfa"],
         "heat": ["#161b22", "#3b235c", "#7c3aed", "#bd93f9", "#56d4dd"],
         "pill_bg": "#1f1a30",
@@ -117,7 +117,7 @@ THEMES = {
         "divider": "#d0d7de",
         "key": "#6d28d9",
         "val": "#1f2328",
-        "swatches": ["#db2777", "#6d28d9", "#0284c7", "#15803d", "#ca8a04", "#ea580c", "#dc2626"],
+        "swatches": ["#db2777", "#b62798", "#9228b8", "#6d28d9", "#4947d3", "#2665cd", "#0284c7"],
         "lang_colors": ["#db2777", "#7c3aed", "#6366f1", "#2563eb", "#0284c7", "#9333ea"],
         "heat": ["#e5e9f0", "#f5d0fe", "#c084fc", "#6d28d9", "#0284c7"],
         "pill_bg": "#f3e8ff",
@@ -359,10 +359,12 @@ def render_hero_dots_svg(
 
     y_cursor = info_start_y + info_font_size
     info_nodes = [
-        f'    <text x="{info_x:.1f}" y="{y_cursor:.1f}" class="mono">'
+        f'    <text x="{info_x:.1f}" y="{y_cursor:.1f}" class="mono" xml:space="preserve">'
         f'<tspan class="title">{html.escape(TITLE_USER)}</tspan>'
         f'<tspan class="at">@</tspan>'
-        f'<tspan class="host">{html.escape(TITLE_HOST)}</tspan></text>'
+        f'<tspan class="host">{html.escape(TITLE_HOST)}</tspan>'
+        f'<tspan class="cursor"> ▌<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.1s" repeatCount="indefinite" /></tspan>'
+        f'</text>'
     ]
     y_cursor += info_line_h
     info_nodes.append(
@@ -395,6 +397,7 @@ def render_hero_dots_svg(
       .header {{ font-family: {FONT_STACK}; font-size: 11px; fill: {theme['header_text']}; }}
       .title {{ font-weight: 700; fill: {theme['title']}; }}
       .host {{ font-weight: 700; fill: {theme['host']}; }}
+      .cursor {{ fill: {theme['host']}; }}
       .at {{ fill: {theme['at']}; }}
       .divider {{ font-family: {FONT_STACK}; font-size: 12px; fill: {theme['divider']}; }}
       .key {{ font-weight: 700; fill: {theme['key']}; }}
@@ -545,10 +548,8 @@ def render_repo_card_svg(spec: dict, live_repo: dict | None, idx: int, theme: di
     wrapped = textwrap.wrap(desc.strip(), width=46)
     if len(wrapped) > 3:
         wrapped = wrapped[:3]
-        if len(wrapped[2]) > 43:
-            wrapped[2] = wrapped[2][:43].rstrip() + "..."
-        else:
-            wrapped[2] += "..."
+        line = wrapped[2][:43] if len(wrapped[2]) > 43 else wrapped[2]
+        wrapped[2] = line.rstrip(".,;: ") + "..."
 
     desc_nodes = [
         f'  <text x="{pad_x}" y="{70 + i * 19}" class="desc">{html.escape(line, quote=False)}</text>'
@@ -688,7 +689,8 @@ def render_activity_svg(
         svg_h = legend_y + 30
         return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{CARD_WIDTH}" height="{svg_h}" viewBox="0 0 {CARD_WIDTH} {svg_h}" role="img" aria-label="{html.escape(TITLE_USER)} 26-week contribution activity">
   <defs>
-    <linearGradient id="actGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <!-- Continuous gradient shared across the entire KPI row -->
+    <linearGradient id="actGrad" gradientUnits="userSpaceOnUse" x1="{pad_x}" y1="0" x2="{CARD_WIDTH - pad_x}" y2="0">
       <stop offset="0%" stop-color="{g0}" />
       <stop offset="50%" stop-color="{g1}" />
       <stop offset="100%" stop-color="{g2}" />
@@ -763,7 +765,8 @@ def render_activity_svg(
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{CARD_WIDTH}" height="{svg_h}" viewBox="0 0 {CARD_WIDTH} {svg_h}" role="img" aria-label="{html.escape(TITLE_USER)} GitHub activity summary">
   <defs>
-    <linearGradient id="actGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <!-- Continuous gradient shared across the entire KPI row -->
+    <linearGradient id="actGrad" gradientUnits="userSpaceOnUse" x1="{pad_x}" y1="0" x2="{CARD_WIDTH - pad_x}" y2="0">
       <stop offset="0%" stop-color="{g0}" />
       <stop offset="50%" stop-color="{g1}" />
       <stop offset="100%" stop-color="{g2}" />
