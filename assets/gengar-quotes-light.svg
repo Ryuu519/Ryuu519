@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="28" viewBox="0 0 520 28" role="img" aria-label="Rotating cute captions">
+  <style>
+    .q {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Mono', 'DejaVu Sans Mono', Consolas, monospace;
+      font-size: 12px;
+      fill: #6d28d9;
+      text-anchor: middle;
+    }
+  </style>
+
+  <text x="260" y="18" class="q" opacity="1">
+    boo! thanks for stopping by (づ｡◕‿‿◕｡)づ
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.118;0.133;0.985;1" dur="28s" repeatCount="indefinite" />
+  </text>
+
+  <text x="260" y="18" class="q" opacity="0">
+    thanks for scrolling this far ₊˚⊹♡
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.143;0.158;0.261;0.276;1" dur="28s" repeatCount="indefinite" />
+  </text>
+
+  <text x="260" y="18" class="q" opacity="0">
+    caught you peeking at my readme (๑˃ᴗ˂)ﻭ
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.286;0.301;0.404;0.419;1" dur="28s" repeatCount="indefinite" />
+  </text>
+
+  <text x="260" y="18" class="q" opacity="0">
+    gengar ate my sleep schedule (－_－) zzZ
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.429;0.444;0.547;0.562;1" dur="28s" repeatCount="indefinite" />
+  </text>
+
+  <text x="260" y="18" class="q" opacity="0">
+    boo! hope your code compiles on the first try (ﾉ&gt;ω&lt;)ﾉ
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.571;0.586;0.689;0.704;1" dur="28s" repeatCount="indefinite" />
+  </text>
+
+  <text x="260" y="18" class="q" opacity="0">
+    just vibes, caffeine &amp; late-night commits ✧
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.714;0.729;0.832;0.847;1" dur="28s" repeatCount="indefinite" />
+  </text>
+
+  <text x="260" y="18" class="q" opacity="0">
+    no bugs were harmed here... probably (¬‿¬)
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.857;0.872;0.960;0.975;1" dur="28s" repeatCount="indefinite" />
+  </text>
+</svg>

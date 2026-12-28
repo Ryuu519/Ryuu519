@@ -43,5 +43,10 @@
 
 <!-- Optional: uncomment to add a small anime pixel art GIF at the bottom -->
 <p align="center">
-  <img src="./assets/pixel-girl.gif" width="160" alt="anime pixel art" />
+  <img src="./assets/gengar.gif" width="160" alt="gengar pixel art" />
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/gengar-quotes-light.svg" />
+    <img src="./assets/gengar-quotes-dark.svg" width="520" alt="cute animated caption" />
+  </picture>
 </p>
