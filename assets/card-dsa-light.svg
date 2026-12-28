@@ -21,8 +21,8 @@
   <rect x="0" y="0" width="400" height="4" fill="url(#cardGrad3)" clip-path="url(#cardClip3)" />
   <text x="20" y="38"><tspan class="prompt">&gt; </tspan><tspan class="name">Data-Structures</tspan></text>
   <line x1="20" y1="49" x2="380" y2="49" stroke="#d0d7de" stroke-width="1" />
-  <text x="20" y="70" class="desc">Implementations of core data structures and</text>
-  <text x="20" y="89" class="desc">classic algorithms in Python.</text>
+  <text x="20" y="70" class="desc">Different data structures implementation in</text>
+  <text x="20" y="89" class="desc">python</text>
   <circle cx="25" cy="134" r="4.5" fill="#2563eb" />
   <text x="35" y="138" class="lang">Python</text>
 
