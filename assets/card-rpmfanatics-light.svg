@@ -26,7 +26,7 @@
   <text x="20" y="108" class="desc">car enthusiasts to showcase their builds...</text>
   <circle cx="25" cy="134" r="4.5" fill="#db2777" />
   <text x="35" y="138" class="lang">Go</text>
-
+  <text x="64.4" y="138" class="muted">&#9733; 3</text>
   <rect x="258" y="122" width="122" height="22" rx="11" fill="#f3e8ff" stroke="#d8b4fe" stroke-width="1" />
   <text x="319.0" y="136.5" text-anchor="middle" class="pill">Gin · GORM · JWT</text>
 </svg>

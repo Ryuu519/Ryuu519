@@ -26,26 +26,26 @@
   <text x="26" y="52" class="label">LANGUAGES ACROSS PUBLIC REPOS</text>
   <rect x="26" y="62" width="648" height="14" rx="7" fill="#e5e9f0" />
   <g clip-path="url(#stackBarClip)">
-    <rect x="26.0" y="62" width="386.1" height="14" fill="#db2777" />
-    <rect x="412.1" y="62" width="116.7" height="14" fill="#7c3aed" />
-    <rect x="528.8" y="62" width="61.3" height="14" fill="#6366f1" />
-    <rect x="590.1" y="62" width="35.8" height="14" fill="#2563eb" />
-    <rect x="625.9" y="62" width="23.4" height="14" fill="#0284c7" />
-    <rect x="649.3" y="62" width="24.7" height="14" fill="#9333ea" />
+    <rect x="26.0" y="62" width="377.2" height="14" fill="#db2777" />
+    <rect x="403.2" y="62" width="114.0" height="14" fill="#7c3aed" />
+    <rect x="517.2" y="62" width="59.9" height="14" fill="#6366f1" />
+    <rect x="577.1" y="62" width="37.8" height="14" fill="#2563eb" />
+    <rect x="614.9" y="62" width="35.0" height="14" fill="#0284c7" />
+    <rect x="649.9" y="62" width="24.1" height="14" fill="#9333ea" />
   </g>
   <g>
     <circle cx="31" cy="100" r="4.5" fill="#db2777" />
-    <text x="42" y="104" class="mono"><tspan class="val">C++</tspan><tspan class="muted">  59.6%</tspan></text>
+    <text x="42" y="104" class="mono"><tspan class="val">C++</tspan><tspan class="muted">  58.2%</tspan></text>
     <circle cx="247" cy="100" r="4.5" fill="#7c3aed" />
-    <text x="258" y="104" class="mono"><tspan class="val">Python</tspan><tspan class="muted">  18.0%</tspan></text>
+    <text x="258" y="104" class="mono"><tspan class="val">Python</tspan><tspan class="muted">  17.6%</tspan></text>
     <circle cx="463" cy="100" r="4.5" fill="#6366f1" />
-    <text x="474" y="104" class="mono"><tspan class="val">TypeScript</tspan><tspan class="muted">  9.5%</tspan></text>
+    <text x="474" y="104" class="mono"><tspan class="val">TypeScript</tspan><tspan class="muted">  9.2%</tspan></text>
     <circle cx="31" cy="124" r="4.5" fill="#2563eb" />
-    <text x="42" y="128" class="mono"><tspan class="val">CMake</tspan><tspan class="muted">  5.5%</tspan></text>
+    <text x="42" y="128" class="mono"><tspan class="val">Go</tspan><tspan class="muted">  5.8%</tspan></text>
     <circle cx="247" cy="124" r="4.5" fill="#0284c7" />
-    <text x="258" y="128" class="mono"><tspan class="val">Go</tspan><tspan class="muted">  3.6%</tspan></text>
+    <text x="258" y="128" class="mono"><tspan class="val">CMake</tspan><tspan class="muted">  5.4%</tspan></text>
     <circle cx="463" cy="124" r="4.5" fill="#9333ea" />
-    <text x="474" y="128" class="mono"><tspan class="val">Other</tspan><tspan class="muted">  3.8%</tspan></text>
+    <text x="474" y="128" class="mono"><tspan class="val">Other</tspan><tspan class="muted">  3.7%</tspan></text>
   </g>
   <line x1="26" y1="146" x2="674" y2="146" stroke="#d0d7de" stroke-width="1" />
   <g>
