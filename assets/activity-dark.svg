@@ -21,13 +21,13 @@
   <line x1="1" y1="34" x2="699" y2="34" stroke="#21262d" stroke-width="1" />
   <g>
     <text x="26" y="60" class="klabel">PAST YEAR</text>
-    <text x="26" y="84" class="kval">120</text>
+    <text x="26" y="84" class="kval">123</text>
     <text x="188" y="60" class="klabel">LAST 26 WEEKS</text>
-    <text x="188" y="84" class="kval">81</text>
+    <text x="188" y="84" class="kval">84</text>
     <text x="350" y="60" class="klabel">CURRENT STREAK</text>
-    <text x="350" y="84" class="kval">6 d</text>
+    <text x="350" y="84" class="kval">7 d</text>
     <text x="512" y="60" class="klabel">LONGEST STREAK</text>
-    <text x="512" y="84" class="kval">6 d</text>
+    <text x="512" y="84" class="kval">7 d</text>
   </g>
   <line x1="26" y1="99" x2="674" y2="99" stroke="#21262d" stroke-width="1" />
   <g>
@@ -218,7 +218,8 @@
     <rect x="633" y="132" width="18" height="18" rx="3.5" fill="#3b235c"><title>2026-12-27: 1 contributions</title></rect>
     <rect x="633" y="154" width="18" height="18" rx="3.5" fill="#bd93f9"><title>2026-12-28: 5 contributions</title></rect>
     <rect x="633" y="176" width="18" height="18" rx="3.5" fill="#bd93f9"><title>2026-12-29: 6 contributions</title></rect>
-    <rect x="633" y="198" width="18" height="18" rx="3.5" fill="#56d4dd"><title>2026-12-30: 7 contributions</title></rect>
+    <rect x="633" y="198" width="18" height="18" rx="3.5" fill="#56d4dd"><title>2026-12-30: 9 contributions</title></rect>
+    <rect x="633" y="220" width="18" height="18" rx="3.5" fill="#3b235c"><title>2026-12-31: 1 contributions</title></rect>
     <text x="537" y="309" text-anchor="end" class="muted">Less</text>
     <rect x="545" y="300" width="11" height="11" rx="2.5" fill="#161b22" />
     <rect x="559" y="300" width="11" height="11" rx="2.5" fill="#3b235c" />
